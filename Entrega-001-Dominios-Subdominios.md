@@ -4,7 +4,7 @@
 Este documento presenta la clasificación de los **Dominios** y **Subdominios** identificados en Alpes Partners, diferenciando cuáles son **Core (núcleo estratégico)**, **Supporting (soporte diferenciado)** y **Generic (commodities tecnológicos)**.
 
 ##Puede encontrar los diagramas en el link:
-[Diagramas](https://github.com/nicoGarciaValde/-Alpes-Partners/tree/main/cml/diagramas)
+[Diagramas CMl](https://github.com/nicoGarciaValde/-Alpes-Partners/tree/main/cml/diagramas)
 ---
 
 ## Tabla General de Dominios
