@@ -20,7 +20,7 @@ Los mapas fueron modelados en **Context Mapper (CML)** y complementados con diag
 Esto genera **alta dependencia** y **baja flexibilidad** en la evolución del negocio.
 
 ### 1.2 Context Map AS-IS
-![Context Map AS-IS](cml/diagramas/alpes-contextos-as-is_ContextMap.png)
+![Context Map AS-IS](https://github.com/nicoGarciaValde/-Alpes-Partners/tree/main/cml/diagramas)
 
 ### 1.3 Tabla de Contextos (AS-IS)
 | Bounded Context | Rol Actual                 | Relación Interna |
@@ -38,7 +38,7 @@ Esto genera **alta dependencia** y **baja flexibilidad** en la evolución del ne
 - Se busca **consistencia eventual**, **autonomía de equipos** y **escalabilidad del negocio**.
 
 ### 2.2 Context Map TO-BE
-![Context Map TO-BE](cml/diagramas/alpes-contextos-as-is_ContextMap.png)
+![Context Map TO-BE](https://github.com/nicoGarciaValde/-Alpes-Partners/tree/main/cml/diagramas)
 
 ### 2.3 Tabla de Contextos (TO-BE)
 | Bounded Context         | Tipo de Subdominio | Relaciones principales |
