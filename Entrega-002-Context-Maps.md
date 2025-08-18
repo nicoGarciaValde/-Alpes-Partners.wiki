@@ -3,6 +3,7 @@
 ## Resumen
 En esta entrega se documenta el **Lenguaje Ubicuo** identificado a partir de las sesiones de **Event Storming** del proyecto Alpes Partners.  
 El objetivo es capturar actores, comandos, eventos, proyecciones y sistemas externos, diferenciando entre el estado **AS-IS (monolito actual)** y el **TO-BE (arquitectura basada en eventos y microservicios)**.
+
 [Diagramas Event Storming](https://github.com/nicoGarciaValde/-Alpes-Partners/tree/main/event-Storming)
 ---
 
